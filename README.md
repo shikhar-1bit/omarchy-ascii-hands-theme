@@ -1,0 +1,24 @@
+# ASCII Hands for Omarchy
+
+An Omarchy theme with animated ASCII hands reaching toward a mint Omarchy mark. The palette uses the animation's black canvas, white hands, and exact mint highlight (`#7dffbe`).
+
+## Install
+
+```sh
+omarchy theme install https://github.com/shikhar-1bit/omarchy-ascii-hands-theme
+omarchy theme set "ASCII Hands"
+```
+
+The still background works without animation. On supported Omarchy versions, the matching intro plays when the theme loads and the loop plays on AC power. Omarchy pauses the loop on battery and when animations are disabled.
+
+## Contents
+
+- `colors.toml` — colors for Omarchy and its themed applications.
+- `backgrounds/1-ascii-hands.png` — the still used by the picker and lock screen.
+- `backgrounds/intros/1-ascii-hands.mp4` — the short entrance animation.
+- `backgrounds/loops/1-ascii-hands.mp4` — the live background.
+- `preview.png` — theme preview for the picker and registry.
+
+Artwork and animation by [shikhar-1bit](https://github.com/shikhar-1bit). The Omarchy mark belongs to the Omarchy project.
+
+The original theme artwork, animation, and palette are available under the [MIT License](LICENSE). This license does not grant rights to the Omarchy name or mark.

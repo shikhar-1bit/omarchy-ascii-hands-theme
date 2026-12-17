@@ -1,0 +1,33 @@
+mode = "dark"
+
+# The animation's black canvas, white hands, and mint Omarchy mark.
+accent = "#7dffbe"
+selection = "#24543d"
+selection_foreground = "#f5fff9"
+muted = "#879b92"
+
+background = "#000000"
+dark_background = "#0a1110"
+darker_background = "#050a08"
+lighter_background = "#192722"
+
+foreground = "#e8efeb"
+dark_foreground = "#9bad9f"
+light_foreground = "#f4faf6"
+bright_foreground = "#ffffff"
+
+red = "#ff8f9b"
+yellow = "#efd391"
+green = "#7dffbe"
+cyan = "#84e9dd"
+blue = "#9bc5f0"
+magenta = "#ddb0eb"
+orange = "#ffb387"
+brown = "#c5a282"
+
+bright_red = "#ffb2ba"
+bright_yellow = "#ffe4ad"
+bright_green = "#abffd4"
+bright_cyan = "#adf7ed"
+bright_blue = "#c0dcff"
+bright_magenta = "#eecbfa"
