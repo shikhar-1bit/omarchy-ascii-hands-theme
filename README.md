@@ -2,6 +2,14 @@
 
 An Omarchy theme with animated ASCII hands reaching toward a mint Omarchy mark. The palette uses the animation's black canvas, white hands, and exact mint highlight (`#7dffbe`).
 
+## Screenshots
+
+![ASCII Hands theme and terminal colors](screenshots/3-colors.png)
+
+| Desktop wallpaper | Theme palette |
+| --- | --- |
+| ![ASCII Hands desktop](screenshots/1-desktop.png) | ![Palette foundation](screenshots/2-palette.png) |
+
 ## Install
 
 ```sh
