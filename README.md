@@ -14,7 +14,7 @@ An Omarchy theme with animated ASCII hands reaching toward a mint Omarchy mark. 
 
 ```sh
 omarchy theme install https://github.com/shikhar-1bit/omarchy-ascii-hands-theme
-omarchy theme set "ASCII Hands"
+omarchy theme set "Ascii Hands"
 ```
 
 The still background works without animation. On supported Omarchy versions, the matching intro plays when the theme loads and the loop plays on AC power. Omarchy pauses the loop on battery and when animations are disabled.
@@ -26,6 +26,7 @@ The still background works without animation. On supported Omarchy versions, the
 - `backgrounds/intros/1-ascii-hands.mp4` — the short entrance animation.
 - `backgrounds/loops/1-ascii-hands.mp4` — the live background.
 - `preview.png` — theme preview for the picker and registry.
+- `source/animation.html` — the self-contained artwork and animation source. Its motion repeats every 18 seconds after the intro.
 
 Artwork and animation by [shikhar-1bit](https://github.com/shikhar-1bit). The Omarchy mark belongs to the Omarchy project.
 
